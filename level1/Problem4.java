@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Problem4 {
+public class NumberCheck {
     public static int check(int n) {
         if (n > 0) return 1;
         else if (n < 0) return -1;
