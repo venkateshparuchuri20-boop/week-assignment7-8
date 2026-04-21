@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Problem4 {
+public class Problem5 {
 
     public static double convertKmToMiles(double km) {
         return km * 0.621371;
